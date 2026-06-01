@@ -1,0 +1,67 @@
+# =========================
+# Backend (Python / FastAPI)
+# =========================
+
+# Environments
+backend/.env
+backend/.env.*
+backend/venv/
+backend/env/
+backend/ENV/
+
+# Python Cache
+backend/__pycache__/
+*.py[cod]
+*$py.class
+backend/.pytest_cache/
+
+# User Uploads / Data
+backend/uploads/
+backend/images/
+*.sqlite3
+*.db
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# =========================
+# Frontend (Next.js / Node)
+# =========================
+
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Testing
+frontend/coverage/
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Vercel
+frontend/.vercel
+
+# Typescript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
